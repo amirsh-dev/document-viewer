@@ -1,0 +1,350 @@
+========== JS-007-ways-to-use-js ==========
+1. https://www.digitalocean.com/community/tutorials/how-to-add-javascript-to-html
+
+2. https://www.digitalocean.com/community/tutorials/how-to-write-your-first-javascript-program
+
+========== JS-008-variables ==========
+https://javascript.info/variables
+
+========== JS-009-data-types ==========
+https://javascript.info/types
+
+========== JS-010-comments ==========
+https://javascript.info/comments
+
+
+
+========== JS-011-cast-data-type-together ==========
+https://javascript.info/type-conversions
+
+========== JS-012-get-data-from-user ==========
+https://javascript.info/alert-prompt-confirm
+
+========== JS-013-arithmetic-operators ==========
+https://javascript.info/operators
+
+========== JS-014-exc-handle-discount ==========
+
+
+========== JS-015-comparison-operators ==========
+1. https://javascript.info/comparison
+
+2. https://www.digitalocean.com/community/tutorials/understanding-comparison-and-logical-operators-in-javascript
+
+
+(نکته: فقط قسمت عملگر های مقایسه‌ای مطالعه شود)
+
+========== JS-016-conditional-exc-evenOrOdd-and-average ==========
+https://javascript.info/ifelse
+
+========== JS-017-exc-18Age-and-power ==========
+https://www.digitalocean.com/community/tutorials/how-to-write-conditional-statements-in-javascript
+
+
+========== JS-018-exc-ageCalc-and-hourMinuteCalc ==========
+https://www.digitalocean.com/community/tutorials/how-to-write-conditional-statements-in-javascript
+
+
+========== JS-019-else-refactor-userAgeLimit-exc ==========
+1. https://javascript.info/ifelse
+
+2. https://www.digitalocean.com/community/tutorials/how-to-write-conditional-statements-in-javascript
+
+
+========== JS-020-elseif-exc-student-score-grade ==========
+1. https://javascript.info/ifelse
+
+2. https://www.digitalocean.com/community/tutorials/how-to-write-conditional-statements-in-javascript
+
+
+========== JS-021-NaN-refactor-exc-to-vallidate ==========
+1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN
+
+2. https://medium.com/codetobits/dealing-with-nan-in-javascript-320e3eca9a1a
+
+========== JS-022-switch-case-and-refactor-student-grade ==========
+https://javascript.info/switch
+
+
+
+========== JS-023-ternary-cond ==========
+https://javascript.info/ifelse#conditional-operator
+
+
+
+========== JS-024-assign-value-with-ternary-cond ==========
+https://javascript.info/ifelse#conditional-operator
+
+
+
+========== JS-024-assign-value-with-ternary-cond (1) ==========
+https://javascript.info/ifelse#conditional-operator
+
+
+
+========== JS-025-or-operator-exc-accessToDashboard ==========
+https://javascript.info/logical-operators#or
+
+========== JS-026-and-operator-excRefactor-accessToDashboard ==========
+https://javascript.info/logical-operators#or
+
+========== JS-027-functions ==========
+https://javascript.info/function-basics
+
+https://javascript.info/function-expressions
+
+========== JS-028-functions-parameters ==========
+https://javascript.info/function-basics
+
+https://javascript.info/function-expressions
+
+========== JS-029-three-exc-for-funcs ==========
+https://javascript.info/function-basics
+
+https://javascript.info/function-expressions
+
+========== JS-030-parameters-default-values-and-refactor-excs ==========
+https://javascript.info/function-basics
+
+https://javascript.info/function-expressions
+
+========== JS-031-return-in-functions ==========
+https://javascript.info/function-basics#returning-a-value
+
+========== JS-032-return-3-excs-and-tip ==========
+https://javascript.info/function-basics#returning-a-value
+
+========== JS-033-length-prop-exc-userRegister ==========
+1. https://www.w3schools.com/jsref/jsref_length_string.asp
+
+2. https://javascript.info/string#string-length
+
+========== JS-034-string-methods-01 ==========
+1. https://www.w3schools.com/jsref/jsref_obj_string.asp
+
+2. https://javascript.info/string
+
+========== JS-035-string-excs-caseInSensitiveLogin-and-searchInSentence ==========
+1. https://www.w3schools.com/jsref/jsref_obj_string.asp
+
+2. https://javascript.info/string
+
+========== JS-036-slice-string-and-exc-urlSslCheck ==========
+1. https://www.w3schools.com/jsref/jsref_obj_string.asp
+
+2. https://javascript.info/string
+
+========== JS-037-math-methods ==========
+https://javascript.info/number
+
+========== JS-038-captcha-exc ==========
+https://javascript.info/number
+
+========== JS-039-assignment-operators ==========
+https://javascript.info/operators
+
+========== JS-040-difference-between-x++-and-++x_zip ==========
+1. https://javascript.info/operators
+
+2. https://dev.to/somedood/the-difference-between-x-and-x-44dl
+
+========== JS-041-for-loop ==========
+https://javascript.info/while-for#the-for-loop
+
+========== JS-042-exc-show-0-100-even-numbers ==========
+https://javascript.info/while-for#the-for-loop
+
+========== JS-043-trace-technique ==========
+https://javascript.info/while-for#the-for-loop
+
+========== JS-044-exc-cart-total-price ==========
+https://javascript.info/while-for#the-for-loop
+
+========== JS-045-exc-average-with-for-loop ==========
+https://javascript.info/while-for#the-for-loop
+
+========== JS-046-exc-count-of-user-number-digits ==========
+https://javascript.info/while-for#the-for-loop
+
+========== JS-047-exc-sum-of-digits ==========
+https://javascript.info/while-for#the-for-loop
+
+========== JS-048-while-loop-twoExcs ==========
+https://javascript.info/while-for#the-while-loop
+
+========== JS-049-while-excs-countAndSumOfDigits ==========
+https://javascript.info/while-for#the-while-loop
+
+========== JS-050-exc-show-even-numbers-between-user-numbers ==========
+https://javascript.info/while-for#the-while-loop
+
+========== JS-050-exc-show-even-numbers-between-user-numbers (1) ==========
+https://javascript.info/while-for#the-while-loop
+
+========== JS-051-exc-average-with-user-spec-count-numbers ==========
+https://javascript.info/while-for#the-while-loop
+
+========== JS-052-do-while-loop ==========
+https://javascript.info/while-for#the-do-while-loop
+
+========== JS-053-pow-exc-with-three-loops ==========
+https://javascript.info/while-for#the-do-while-loop
+
+========== JS-054-arrays-intro ==========
+https://javascript.info/array
+
+========== JS-054-arrays-intro (1) ==========
+https://javascript.info/array
+
+========== JS-055-arrays-basic-methods ==========
+https://javascript.info/array
+
+========== JS-056-spec-average-exc-with-arr ==========
+https://javascript.info/array
+
+========== JS-056-spec-average-exc-with-arr (1) ==========
+https://javascript.info/array
+
+========== JS-057-objects- (1) ==========
+https://javascript.info/object
+
+========== JS-058-use-objects-in-arrays ==========
+https://javascript.info/object
+
+========== JS-059-user-register-exc ==========
+https://javascript.info/object
+
+========== JS-060-forEach-method-exc-showUsersList ==========
+https://www.freecodecamp.org/news/javascript-foreach-how-to-loop-through-an-array-in-js/
+
+========== JS-061-includes-and-some ==========
+https://www.w3schools.com/Jsref/jsref_some.asp
+
+========== JS-062-exc-online-shop-buy-product (1) ==========
+https://www.w3schools.com/Jsref/jsref_some.asp
+
+========== JS-063-every-method-exc-conf-call ==========
+https://www.w3schools.com/jsref/jsref_every.asp
+
+========== JS-064-find-and-findIndex-methods ==========
+1. https://www.w3schools.com/jsref/jsref_findindex.asp
+
+2. https://www.w3schools.com/jsref/jsref_find.asp
+
+========== JS-065-exc-forget-password ==========
+1. https://www.w3schools.com/jsref/jsref_findindex.asp
+
+2. https://www.w3schools.com/jsref/jsref_find.asp
+
+========== JS-066-splice-method ==========
+https://www.w3schools.com/jsref/jsref_splice.asp
+
+========== JS-067-exc-advance-shop (1) ==========
+https://www.w3schools.com/jsref/jsref_splice.asp
+
+========== JS-068-filter-method ==========
+https://www.w3schools.com/jsref/jsref_filter.asp
+
+========== JS-069-exc-search-in-site (1) ==========
+https://www.w3schools.com/jsref/jsref_filter.asp
+
+========== JS-070-map-method ==========
+https://www.w3schools.com/jsref/jsref_map.asp
+
+========== JS-071-exc-post-cost ==========
+https://www.w3schools.com/jsref/jsref_map.asp
+
+========== JS-072-array-str-methods-02 ==========
+1. https://www.w3schools.com/jsref/jsref_string_padstart.asp
+
+========== JS-073-exc-reverse-word ==========
+1. https://www.w3schools.com/jsref/jsref_string_padstart.asp
+
+2. https://dev.to/samanthaming/padend-string-method-in-javascript-3d24
+
+========== JS-074-exc-todolist ==========
+1. https://www.w3schools.com/jsref/jsref_string_padstart.asp
+
+2. https://dev.to/samanthaming/padend-string-method-in-javascript-3d24
+
+========== JS-075-exc-task-management ==========
+1. https://www.w3schools.com/jsref/jsref_string_padstart.asp
+
+2. https://dev.to/samanthaming/padend-string-method-in-javascript-3d24
+
+========== JS-076-primitive-reference ==========
+1. https://dev.to/js_catch/02-primitive-and-non-primitive-data-types-in-javascript-2dhd
+
+2. https://medium.com/@junshengpierre/javascript-primitive-values-object-references-361cfc1cbfb0
+
+========== JS-077-exc-buy-ticket-online ==========
+1. https://dev.to/js_catch/02-primitive-and-non-primitive-data-types-in-javascript-2dhd
+
+2. https://medium.com/@junshengpierre/javascript-primitive-values-object-references-361cfc1cbfb0
+
+========== JS-078-template-literal ==========
+https://www.freecodecamp.org/news/template-literals-in-javascript/
+
+========== JS-079-exc-online-exam ==========
+
+
+========== JS-080-best-practice ==========
+1. https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399
+
+2. https://medium.com/before-semicolon/50-javascript-best-practice-rules-to-write-better-code-86ce731311d7
+
+3. https://www.educative.io/blog/javascript-tips-simplify-code
+
+========== JS-081-exc-calc ==========
+1. https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399
+
+2. https://medium.com/before-semicolon/50-javascript-best-practice-rules-to-write-better-code-86ce731311d7
+
+3. https://www.educative.io/blog/javascript-tips-simplify-code
+
+========== JS-082-exc-random-captcha-str-nums ==========
+1. https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399
+
+2. https://medium.com/before-semicolon/50-javascript-best-practice-rules-to-write-better-code-86ce731311d7
+
+3. https://www.educative.io/blog/javascript-tips-simplify-code
+
+========== JS-083-exc-short-link ==========
+1. https://code.tutsplus.com/tutorials/24-javascript-best-practices-for-beginners--net-5399
+
+2. https://medium.com/before-semicolon/50-javascript-best-practice-rules-to-write-better-code-86ce731311d7
+
+3. https://www.educative.io/blog/javascript-tips-simplify-code
+
+========== JS-084-eval ==========
+1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval
+
+2. https://www.w3schools.com/jsref/jsref_eval.asp
+
+3. https://dev.to/amitkhonde/eval-is-evil-why-we-should-not-use-eval-in-javascript-1lbh
+
+========== JS-085-iife-and-anonymous-funcs ==========
+https://developer.mozilla.org/en-US/docs/Glossary/IIFE
+
+========== JS-086-setInterval ==========
+https://www.w3schools.com/jsref/met_win_setinterval.asp
+
+========== JS-087-exc-timer ==========
+https://www.w3schools.com/jsref/met_win_setinterval.asp
+
+========== JS-088-setTimeout-exc-profilePhoto ==========
+https://www.w3schools.com/jsref/met_win_settimeout.asp
+
+
+========== JS-089-flag ==========
+https://www.w3schools.com/jsref/met_win_settimeout.asp
+
+
+========== JS-090-falsy-and-truthy-values ==========
+https://www.w3schools.com/jsref/met_win_settimeout.asp
+
+
+========== JS-091-hoisting ==========
+https://www.w3schools.com/jsref/met_win_settimeout.asp
+
+
